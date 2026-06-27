@@ -16,5 +16,13 @@
   "dependencies": {
     "commander": "^15.0.0",
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/classysandman/davaleba13tkvia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/classysandman/davaleba13tkvia/issues"
+  },
+  "homepage": "https://github.com/classysandman/davaleba13tkvia#readme"
 }
